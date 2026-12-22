@@ -8,5 +8,3 @@ dist/
 *.xci
 *.nsp
 site/downloads/*.exe
-src/renderer/covers/
-site/covers/

@@ -17,6 +17,6 @@ Après `npm run dist`, l'installateur est à redécouper dans `site/downloads/`,
 
 ## Images des jeux
 
-Le dépôt ne contient aucun visuel officiel. Sur chaque page de jeu, « Changer l'image » permet de mettre la sienne.
+Les visuels des jeux (`covers/`) et les captures (`site/compare/`) appartiennent à Level-5, Nintendo et Activision. Les captures viennent du projet YW4 Recomp. Sans fichier dans `src/renderer/covers/`, OL dessine ses propres éclats. Sur chaque page de jeu, « Changer l'image » permet de mettre la sienne.
 
 Projet personnel, sans lien avec Nintendo, Level-5 ou Activision. Aucun jeu ni ROM n'est fourni.

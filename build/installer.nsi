@@ -30,7 +30,7 @@ Section
   CreateShortcut "$DESKTOP\${APP}.lnk" "$INSTDIR\${APP}.exe"
   WriteRegStr HKCU "Software\${APP}" "Dir" "$INSTDIR"
   WriteRegStr HKCU "${UN}" "DisplayName" "${APP}"
-  WriteRegStr HKCU "${UN}" "DisplayVersion" "1.2.0"
+  WriteRegStr HKCU "${UN}" "DisplayVersion" "1.2.1"
   WriteRegStr HKCU "${UN}" "DisplayIcon" "$INSTDIR\${APP}.exe"
   WriteRegStr HKCU "${UN}" "UninstallString" '"$INSTDIR\Desinstaller.exe"'
 SectionEnd
