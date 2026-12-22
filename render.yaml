@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: obsidian-launcher
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: echo "rien à construire"
+    startCommand: node serveur/server.js
+    healthCheckPath: /healthz

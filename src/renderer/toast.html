@@ -1,0 +1,14 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline'">
+<style>
+@font-face{font-family:Chakra;font-weight:600;src:url(fonts/chakra-petch-latin-600-normal.woff2)}
+@font-face{font-family:Figtree;font-weight:300 900;src:url(fonts/figtree-latin-wght-normal.woff2)}
+body{margin:8px;overflow:hidden;font-family:Figtree;color:#eef2f0}
+.t{position:relative;display:grid;grid-template-columns:72px 1fr;align-items:center;height:92px;background:#121617;clip-path:polygon(0 0,100% 0,100% 74%,95% 100%,0 100%);animation:in .45s cubic-bezier(.2,.9,.2,1),out .35s 4.5s forwards}
+.platine{background:linear-gradient(105deg,#17332c,#1f2b4d 45%,#3b2850 75%,#4a3524);animation-delay:0s,7s}
+.i{display:grid;place-items:center}
+b{display:block;font:600 19px/1.2 Chakra;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+span{font-size:13px;color:#aab3b0}.platine span{color:#dbe4ee}div{min-width:0}
+@keyframes in{from{transform:translateX(110%)}}@keyframes out{to{transform:translateX(110%)}}
+@media (prefers-reduced-motion:reduce){.t{animation:none}}
+</style><div class="t" id="t"><div class="i" id="i"></div><div><span id="g"></span><b id="n"></b><span id="c"></span></div></div>
+<script src="art.js"></script><script src="toast.js"></script></html>

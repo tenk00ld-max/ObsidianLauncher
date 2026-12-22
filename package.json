@@ -1,0 +1,44 @@
+{
+  "name": "obsidian-launcher",
+  "productName": "ObsidianLauncher",
+  "version": "1.2.0",
+  "description": "ObsidianLauncher (OL) : tous mes jeux recompilés, au même endroit.",
+  "author": "ObsidianLauncher",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "dist": "electron-builder --win dir --x64 && makensis -V2 build/installer.nsi"
+  },
+  "build": {
+    "appId": "fr.obsidian.launcher",
+    "productName": "ObsidianLauncher",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "win": {
+      "icon": "build/icon.ico",
+      "target": "dir"
+    },
+    "electronLanguages": [
+      "fr",
+      "en-US"
+    ]
+  },
+  "dependencies": {
+    "extract-zip": "^2.0.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource/chakra-petch": "^5.3.1",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
